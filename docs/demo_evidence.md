@@ -135,7 +135,27 @@ Retail investors lack systematic tools to analyze the AI industry supply chain. 
 
 **Our solution:** Decompose the AI industry into 14 structural segments, apply the Chokepoint Hunter framework to detect supply bottlenecks before the market prices them in, and generate data-driven trading signals with validated backtest evidence.
 
-## 7. Verifiable Usage Evidence
+## 7. ✅ Bitget Integration — Live Data from Bitget US Stock Market
+
+Generated June 6, 2026 from Bitget Spot Market API:
+
+```
+📡 Bitget 代币化美股实时行情
+   AMD    $456.71   🔴 -9.63%  Vol: $125,697
+   AMZN   $244.63   🔴 -2.99%  Vol: $17,383
+   GOOGL  $364.49   🔴 -1.25%  Vol: $158,879
+   META   $591.92   🔴 -5.09%  Vol: $9,062
+   MSFT   $413.61   🔴 -4.08%  Vol: $57,678
+   NVDA   $204.90   🔴 -4.57%  Vol: $404,059
+   QQQ    $706.52   🔴 -3.69%  Vol: $319,944
+   SPY    $740.14   🔴 -2.34%  Vol: $6,778
+```
+
+**Integration method:** bgc CLI → Bitget Spot Market API → Real-time ticker data
+**Available assets:** 6 AI stocks + 3 ETFs = 9 tokenized US assets on Bitget
+**Data flow:** Bitget data feeds directly into the agent's strategy engine alongside Alpha Vantage data
+
+## 8. Verifiable Usage Evidence
 
 | Evidence Type | Status | Details |
 |:-------------|:------:|:--------|

@@ -130,17 +130,41 @@ WOLF (Wolfspeed) | RSI均值回归 | 置信度:高 | RSI=28.3严重超卖，低�
 
 ## 🔧 与 Bitget 集成
 
-本项目通过两种方式接入 Bitget：
+本项目通过两种方式深度集成 Bitget：
 
-1. **Bitget Playbook** — 用于策略回测和部署
-   ```bash
-   npx bitget-hub upgrade-all --target claude
-   ```
-   
-2. **Bitget Agent Hub (MCP)** — 用于实盘执行
-   ```bash
-   bgc account get_account_assets
-   ```
+### 🟢 Bitget Tokenized US Stock 实时行情
+
+通过 **bgc CLI** 直接读取 Bitget 平台上 8 种代币化 AI 美股 + 3 种 AI 相关 ETF 的实时行情：
+
+```bash
+python3 scripts/bitget_integration.py
+```
+
+输出示例：
+```
+📡 Bitget 代币化美股实时行情
+   AMD    $456.71   🔴 -9.63%  Vol: $125,697
+   NVDA   $204.90   🔴 -4.57%  Vol: $404,059
+   QQQ    $706.52   🔴 -3.69%
+```
+
+支持标的：NVDA, AMD, GOOGL, META, MSFT, AMZN, QQQ, SPY, IVV
+
+### 🟢 Bitget Playbook（策略回测）
+
+Playbook 描述交易想法 → AI 生成策略 → 回测（PnL/夏普/胜率）→ 沙箱执行
+
+```bash
+npx @bitget-ai/getagent-skill
+```
+
+### 🟢 Bitget Agent Hub（MCP Server）
+
+一行命令接入 Claude Code / Cursor，调用 58 个 Bitget 交易 API：
+
+```bash
+claude mcp add -s user -- bitget -- npx -y bitget-mcp-server
+```
 
 ---
 
