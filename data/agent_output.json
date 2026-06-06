@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-06-06 20:00",
+  "total_signals": 6,
+  "signals": [
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "segment": "芯片设备",
+      "strategy": "产业链资金流",
+      "direction": "LONG",
+      "confidence": "中",
+      "current_price": "",
+      "reason": "环节芯片设备5日涨幅+-2.5%，资金流入显著"
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "segment": "芯片设备",
+      "strategy": "产业链资金流",
+      "direction": "LONG",
+      "confidence": "中",
+      "current_price": "",
+      "reason": "环节芯片设备5日涨幅+-2.5%，资金流入显著"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "segment": "芯片设备",
+      "strategy": "产业链资金流",
+      "direction": "LONG",
+      "confidence": "中",
+      "current_price": "",
+      "reason": "环节芯片设备5日涨幅+-2.5%，资金流入显著"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML (ADR)",
+      "segment": "芯片设备",
+      "strategy": "产业链资金流",
+      "direction": "LONG",
+      "confidence": "中",
+      "current_price": "$1641.74",
+      "reason": "环节芯片设备5日涨幅+-2.5%，资金流入显著"
+    },
+    {
+      "ticker": "ENTG",
+      "name": "Entegris",
+      "segment": "芯片设备",
+      "strategy": "产业链资金流",
+      "direction": "LONG",
+      "confidence": "中",
+      "current_price": "$125.41",
+      "reason": "环节芯片设备5日涨幅+-2.5%，资金流入显著"
+    },
+    {
+      "ticker": "ACLS",
+      "name": "Axcelis Technologies",
+      "segment": "芯片设备",
+      "strategy": "产业链资金流",
+      "direction": "LONG",
+      "confidence": "中",
+      "current_price": "$147.16",
+      "reason": "环节芯片设备5日涨幅+-2.5%，资金流入显著"
+    }
+  ],
+  "data_status": {
+    "cached_stocks": 15,
+    "segments": 5
+  }
+}
