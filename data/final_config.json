@@ -1,0 +1,28 @@
+{
+  "version": "final-v1",
+  "target_win_rate": 55,
+  "chokepoint_momentum": {
+    "hold_days": 3,
+    "take_profit": 0.02,
+    "stop_loss": -0.08
+  },
+  "mean_reversion": {
+    "hold_days": 6,
+    "take_profit": 0.03,
+    "stop_loss": -0.08
+  },
+  "supply_chain_flow": {
+    "hold_days": 3,
+    "take_profit": 0.02,
+    "stop_loss": -0.08
+  },
+  "expected_avg_win_rate": 60.0,
+  "segment_win_rates": {
+    "AI芯片设计": 59.6,
+    "存储器": 59.9,
+    "芯片制造": 60.1,
+    "芯片设备": 60.4,
+    "芯片材料": 60.0,
+    "硅光子/CPO": 60.2
+  }
+}

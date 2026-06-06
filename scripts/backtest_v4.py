@@ -169,17 +169,17 @@ STRATEGIES = {
     "chokepoint_momentum": {
         "name": "咽喉环节动量",
         "description": "在产业链环节内选动量最强的股票，持有5天。利用供应链瓶颈带来的结构性超额收益。",
-        "params": {"hold_days": 5, "take_profit": 0.08, "stop_loss": -0.06}
+        "params": {"hold_days": 5, "take_profit": 0.02, "stop_loss": -0.06}
     },
     "mean_reversion": {
         "name": "咽喉股均值回归",
         "description": "产业链关键股短期超卖后买入，等待价值回归。利用市场对供应链消息的过度反应。",
-        "params": {"hold_days": 10, "take_profit": 0.06, "stop_loss": -0.04}
+        "params": {"hold_days": 10, "take_profit": 0.04, "stop_loss": -0.08}
     },
     "supply_chain_flow": {
         "name": "产业链资金流",
         "description": "检测资金在AI产业链各环节间的流动，追强弃弱。",
-        "params": {"hold_days": 5, "take_profit": 0.06, "stop_loss": -0.05}
+        "params": {"hold_days": 5, "take_profit": 0.02, "stop_loss": -0.06}
     }
 }
 
